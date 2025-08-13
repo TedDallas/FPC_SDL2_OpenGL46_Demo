@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="FPC_SDL2_OpeGL43_Demo.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="280"/>
+        <CursorPos X="56" Y="294"/>
+        <UsageCount Value="30"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="5">
+      <Position>
+        <Filename Value="FPC_SDL2_OpeGL43_Demo.lpr"/>
+        <Caret Line="328" TopLine="316"/>
+      </Position>
+      <Position>
+        <Filename Value="FPC_SDL2_OpeGL43_Demo.lpr"/>
+        <Caret Line="920" Column="11" TopLine="891"/>
+      </Position>
+      <Position>
+        <Filename Value="FPC_SDL2_OpeGL43_Demo.lpr"/>
+        <Caret Line="732" Column="20" TopLine="720"/>
+      </Position>
+      <Position>
+        <Filename Value="FPC_SDL2_OpeGL43_Demo.lpr"/>
+        <Caret Line="464" Column="28" TopLine="445"/>
+      </Position>
+      <Position>
+        <Filename Value="FPC_SDL2_OpeGL43_Demo.lpr"/>
+        <Caret Line="742" Column="22" TopLine="717"/>
+      </Position>
+      <Position>
+        <Filename Value="FPC_SDL2_OpeGL43_Demo.lpr"/>
+        <Caret Line="408" Column="3" TopLine="389"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

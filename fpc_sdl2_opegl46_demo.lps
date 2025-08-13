@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="fpc_sdl2_opegl46_demo.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <CursorPos Y="3"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="5">
+      <Position>
+        <Filename Value="fpc_sdl2_opegl46_demo.lpr"/>
+        <Caret Line="8" Column="92"/>
+      </Position>
+      <Position>
+        <Filename Value="fpc_sdl2_opegl46_demo.lpr"/>
+        <Caret Line="5" Column="86"/>
+      </Position>
+      <Position>
+        <Filename Value="fpc_sdl2_opegl46_demo.lpr"/>
+        <Caret Line="4"/>
+      </Position>
+      <Position>
+        <Filename Value="fpc_sdl2_opegl46_demo.lpr"/>
+        <Caret Line="762" Column="5" TopLine="725"/>
+      </Position>
+      <Position>
+        <Filename Value="fpc_sdl2_opegl46_demo.lpr"/>
+        <Caret Line="3"/>
+      </Position>
+      <Position>
+        <Filename Value="fpc_sdl2_opegl46_demo.lpr"/>
+        <Caret Line="762" TopLine="725"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
